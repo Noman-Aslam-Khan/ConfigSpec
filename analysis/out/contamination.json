@@ -1,0 +1,11 @@
+{
+  "n": 51,
+  "overlap_violations": 0,
+  "spec_leaks": 0,
+  "recurring_docs": 29,
+  "ambiguous_docs": 12,
+  "ambiguous_rate": 0.41379310344827586,
+  "global_key_reward": 0.7662931839402425,
+  "distinct_dialects": 51,
+  "distinct_rate": 1.0
+}

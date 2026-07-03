@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+analysis/out/rollouts.jsonl
+*.env
+.env
+secrets/
+.DS_Store
+PLAN.md
+writeup/WRITEUP.html
